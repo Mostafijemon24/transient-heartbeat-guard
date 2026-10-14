@@ -1,0 +1,15 @@
+/.git
+/.github
+/vendor
+/tests
+/docs
+/bin
+/prototype
+.gitignore
+.editorconfig
+.distignore
+composer.json
+composer.lock
+phpunit.xml.dist
+phpcs.xml.dist
+.phpunit.result.cache

@@ -1,0 +1,1654 @@
+# Copyright (C) 2026 Transient & Heartbeat Guard contributors
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Transient & Heartbeat Guard 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/transient-heartbeat-guard\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-10-14T19:47:18+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: transient-heartbeat-guard\n"
+
+#. Plugin Name of the plugin
+#: transient-heartbeat-guard.php
+#: admin/class-admin-pages.php:61
+#: admin/class-admin.php:68
+msgid "Transient & Heartbeat Guard"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: transient-heartbeat-guard.php
+msgid "https://github.com/transient-heartbeat-guard/transient-heartbeat-guard"
+msgstr ""
+
+#. Description of the plugin
+#: transient-heartbeat-guard.php
+msgid "Local transient cleanup, database diagnostics and Heartbeat optimization. Previews before deleting, removes only verified-expired transients, and tunes Heartbeat frequency per context."
+msgstr ""
+
+#. Author of the plugin
+#: transient-heartbeat-guard.php
+msgid "Transient & Heartbeat Guard contributors"
+msgstr ""
+
+#: admin/class-admin-actions.php:51
+msgid "Your session has expired. Reload the page and try again."
+msgstr ""
+
+#: admin/class-admin-actions.php:54
+#: admin/class-admin-actions.php:66
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: admin/class-admin-actions.php:125
+msgid "Cleanup requires explicit confirmation."
+msgstr ""
+
+#: admin/class-admin-pages.php:33
+msgid "Inspect transient storage, clean expired data safely, and tune Heartbeat request frequency."
+msgstr ""
+
+#: admin/class-admin-pages.php:34
+msgid "Bounded, read-only inspection of transient storage. Nothing is deleted on this screen."
+msgstr ""
+
+#: admin/class-admin-pages.php:35
+msgid "Review verified-expired candidates and remove them in safe, re-verified batches."
+msgstr ""
+
+#: admin/class-admin-pages.php:36
+msgid "Configure Heartbeat request frequency per context using supported WordPress hooks."
+msgstr ""
+
+#: admin/class-admin-pages.php:37
+msgid "Sanitized history of scans, cleanups and configuration changes."
+msgstr ""
+
+#: admin/class-admin-pages.php:38
+msgid "Plugin behavior, cleanup policy, Heartbeat management and diagnostics options."
+msgstr ""
+
+#: admin/class-admin-pages.php:39
+msgid "Live environment checks for safe operation and compatibility."
+msgstr ""
+
+#: admin/class-admin-pages.php:50
+msgid "You are not allowed to access this page."
+msgstr ""
+
+#: admin/class-admin-pages.php:102
+msgid "Settings saved."
+msgstr ""
+
+#: admin/class-admin-pages.php:103
+msgid "Settings saved. Some values were outside the allowed range and were adjusted."
+msgstr ""
+
+#: admin/class-admin-pages.php:104
+msgid "Settings restored to defaults."
+msgstr ""
+
+#: admin/class-admin-pages.php:105
+msgid "Heartbeat policy saved."
+msgstr ""
+
+#: admin/class-admin-pages.php:106
+msgid "Heartbeat policy rejected: one or more frequencies are invalid. Nothing was changed."
+msgstr ""
+
+#: admin/class-admin-pages.php:107
+msgid "Heartbeat reset. WordPress default behavior restored."
+msgstr ""
+
+#: admin/class-admin-pages.php:108
+msgid "Diagnostics completed."
+msgstr ""
+
+#: admin/class-admin-pages.php:109
+msgid "Run a scan first."
+msgstr ""
+
+#: admin/class-admin-pages.php:139
+#: admin/views/scanner.php:124
+msgid "No expiration recorded"
+msgstr ""
+
+#: admin/class-admin-pages.php:142
+msgid "Malformed timeout"
+msgstr ""
+
+#. translators: %s: human time difference.
+#: admin/class-admin-pages.php:147
+#, php-format
+msgid "Expired %s ago"
+msgstr ""
+
+#. translators: %s: human time difference.
+#: admin/class-admin-pages.php:150
+#, php-format
+msgid "Valid · %s left"
+msgstr ""
+
+#: admin/class-admin-pages.php:161
+msgid "Orphaned timeout"
+msgstr ""
+
+#: admin/class-admin-pages.php:163
+msgid "Site"
+msgstr ""
+
+#: admin/class-admin-pages.php:163
+msgid "Transient"
+msgstr ""
+
+#: admin/class-admin-pages.php:164
+msgid "Network"
+msgstr ""
+
+#: admin/class-admin-pages.php:175
+msgid "Eligible"
+msgstr ""
+
+#: admin/class-admin-pages.php:176
+#: admin/views/heartbeat.php:90
+#: admin/views/overview.php:133
+msgid "Preserved"
+msgstr ""
+
+#: admin/class-admin-pages.php:177
+#: admin/views/cleanup.php:216
+msgid "Excluded"
+msgstr ""
+
+#: admin/class-admin.php:29
+msgid "Overview"
+msgstr ""
+
+#: admin/class-admin.php:30
+msgid "Transient Scanner"
+msgstr ""
+
+#: admin/class-admin.php:31
+msgid "Cleanup Center"
+msgstr ""
+
+#: admin/class-admin.php:32
+msgid "Heartbeat Control"
+msgstr ""
+
+#: admin/class-admin.php:33
+msgid "Activity Logs"
+msgstr ""
+
+#: admin/class-admin.php:34
+msgid "Settings"
+msgstr ""
+
+#: admin/class-admin.php:35
+#: admin/views/overview.php:32
+#: admin/views/settings.php:29
+msgid "Diagnostics"
+msgstr ""
+
+#: admin/class-admin.php:69
+#: admin/views/header.php:13
+msgid "T&H Guard"
+msgstr ""
+
+#: admin/class-admin.php:141
+msgid "Transient & Heartbeat Guard: the last cleanup was interrupted. Re-running expired-only cleanup is safe."
+msgstr ""
+
+#: admin/class-admin.php:143
+#: admin/views/overview.php:65
+msgid "Open Cleanup Center"
+msgstr ""
+
+#. translators: %d: number of entries.
+#: admin/class-admin.php:154
+#, php-format
+msgid "Transient & Heartbeat Guard: %d verified-expired transient entry is ready for review."
+msgid_plural "Transient & Heartbeat Guard: %d verified-expired transient entries are ready for review."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/class-admin.php:159
+msgid "Review cleanup"
+msgstr ""
+
+#: admin/class-admin.php:173
+msgid "Open"
+msgstr ""
+
+#: admin/views/cleanup.php:24
+msgid "Removing expired transients in batches…"
+msgstr ""
+
+#. translators: %d: batch size.
+#: admin/views/cleanup.php:29
+#, php-format
+msgid "Batch size %d · re-verifying expiration before each delete"
+msgstr ""
+
+#: admin/views/cleanup.php:32
+msgid "Cancel cleanup"
+msgstr ""
+
+#. translators: 1: status, 2: date.
+#: admin/views/cleanup.php:46
+#, php-format
+msgid "Last cleanup: %1$s · %2$s"
+msgstr ""
+
+#. translators: 1: removed, 2: orphan timeouts removed, 3: skipped, 4: failed, 5: size.
+#: admin/views/cleanup.php:54
+#, php-format
+msgid "Removed %1$d expired transients and %2$d orphaned timeouts · %3$d skipped · %4$d failed · ~%5$s freed. Expiration was re-verified at deletion time for each record."
+msgstr ""
+
+#: admin/views/cleanup.php:66
+msgid "Skipped entries"
+msgstr ""
+
+#: admin/views/cleanup.php:67
+msgid "Failed entries"
+msgstr ""
+
+#: admin/views/cleanup.php:75
+msgid "Database error"
+msgstr ""
+
+#: admin/views/cleanup.php:75
+msgid "Value row could not be deleted"
+msgstr ""
+
+#: admin/views/cleanup.php:82
+#: admin/views/scanner.php:52
+msgid "Re-scan"
+msgstr ""
+
+#: admin/views/cleanup.php:83
+msgid "View in logs"
+msgstr ""
+
+#: admin/views/cleanup.php:92
+msgid "No cleanup candidates"
+msgstr ""
+
+#: admin/views/cleanup.php:93
+msgid "Run a transient scan first to identify expired entries that are safe to remove."
+msgstr ""
+
+#: admin/views/cleanup.php:94
+#: admin/views/overview.php:56
+#: admin/views/overview.php:63
+msgid "Scan transients"
+msgstr ""
+
+#: admin/views/cleanup.php:115
+msgid "Scan results are outdated. Cleanup still re-verifies every entry at delete time, but re-scan for an accurate preview."
+msgstr ""
+
+#: admin/views/cleanup.php:119
+msgid "Verified candidates"
+msgstr ""
+
+#: admin/views/cleanup.php:119
+msgid "expired & safe to remove"
+msgstr ""
+
+#: admin/views/cleanup.php:120
+msgid "Excluded (uncertain)"
+msgstr ""
+
+#: admin/views/cleanup.php:120
+msgid "kept — never bulk-deleted"
+msgstr ""
+
+#: admin/views/cleanup.php:121
+msgid "Est. rows affected"
+msgstr ""
+
+#: admin/views/cleanup.php:121
+msgid "value + timeout rows"
+msgstr ""
+
+#: admin/views/cleanup.php:122
+msgid "Est. storage freed"
+msgstr ""
+
+#: admin/views/cleanup.php:122
+msgid "approximate"
+msgstr ""
+
+#: admin/views/cleanup.php:126
+msgid "Destructive action."
+msgstr ""
+
+#. translators: %d: uncertain count.
+#: admin/views/cleanup.php:129
+#, php-format
+msgid "Deleted transient data cannot be restored — WordPress or plugins may regenerate it on demand. Only verified-expired entries are removed; the %d uncertain entries are excluded automatically."
+msgstr ""
+
+#. translators: %d: count.
+#: admin/views/cleanup.php:138
+#, php-format
+msgid "Cleanup candidates (%d)"
+msgstr ""
+
+#: admin/views/cleanup.php:145
+msgid "Select all candidates"
+msgstr ""
+
+#: admin/views/cleanup.php:146
+#: admin/views/scanner.php:177
+msgid "Logical transient"
+msgstr ""
+
+#: admin/views/cleanup.php:147
+msgid "Expired"
+msgstr ""
+
+#: admin/views/cleanup.php:148
+#: admin/views/scanner.php:180
+msgid "Size"
+msgstr ""
+
+#: admin/views/cleanup.php:149
+msgid "Owner (hint)"
+msgstr ""
+
+#: admin/views/cleanup.php:153
+msgid "No verified-expired entries in the last scan."
+msgstr ""
+
+#. translators: 1: shown, 2: total.
+#: admin/views/cleanup.php:176
+#, php-format
+msgid "Showing a sample of %1$d of %2$d candidates. Bulk cleanup processes all verified candidates."
+msgstr ""
+
+#: admin/views/cleanup.php:178
+msgid "Bulk cleanup processes every verified-expired entry, including ones created after this scan."
+msgstr ""
+
+#: admin/views/cleanup.php:183
+#: admin/js/admin.js:174
+msgid "Clean selected…"
+msgstr ""
+
+#. translators: %d: count.
+#: admin/views/cleanup.php:187
+#, php-format
+msgid "Clean %d expired transients…"
+msgstr ""
+
+#: admin/views/cleanup.php:196
+msgid "Excluded: possible operational use"
+msgstr ""
+
+#: admin/views/cleanup.php:201
+msgid "These expired entries match lock/queue/session patterns and are never bulk-deleted. \"Flag for manual review\" is enabled, so you may select them explicitly above with \"Clean selected\"."
+msgstr ""
+
+#: admin/views/cleanup.php:202
+msgid "These expired entries match lock/queue/session patterns and are excluded from cleanup. Enable \"Flag for manual review\" in Settings to allow explicit selection."
+msgstr ""
+
+#: admin/views/diagnostics.php:23
+msgid "Passed"
+msgstr ""
+
+#: admin/views/diagnostics.php:24
+#: admin/views/logs.php:34
+msgid "Warning"
+msgstr ""
+
+#: admin/views/diagnostics.php:25
+#: includes/class-diagnostics.php:222
+msgid "Failed"
+msgstr ""
+
+#: admin/views/diagnostics.php:26
+msgid "N/A"
+msgstr ""
+
+#: admin/views/diagnostics.php:33
+msgid "Run checks"
+msgstr ""
+
+#: admin/views/diagnostics.php:38
+msgid "Export sanitized report"
+msgstr ""
+
+#. translators: 1: passed count, 2: total.
+#: admin/views/diagnostics.php:43
+#, php-format
+msgid "%1$d of %2$d checks passed · evaluated live on page load"
+msgstr ""
+
+#: admin/views/header.php:29
+msgid "Plugin features are disabled."
+msgstr ""
+
+#: admin/views/header.php:30
+msgid "Scanning, cleanup and Heartbeat management are paused. Re-enable them in Settings."
+msgstr ""
+
+#: admin/views/header.php:31
+msgid "Open Settings"
+msgstr ""
+
+#: admin/views/heartbeat.php:19
+msgid "Disabled (unless a script requires it)"
+msgstr ""
+
+#: admin/views/heartbeat.php:24
+msgid "WordPress admin / Dashboard"
+msgstr ""
+
+#: admin/views/heartbeat.php:24
+msgid "Notifications and admin Heartbeat (core default 60s)"
+msgstr ""
+
+#: admin/views/heartbeat.php:25
+msgid "Post & page editor"
+msgstr ""
+
+#: admin/views/heartbeat.php:25
+msgid "Powers post locking and classic-editor autosave. Capped at 120s (post locks expire after 150s)."
+msgstr ""
+
+#: admin/views/heartbeat.php:26
+#: admin/views/heartbeat.php:89
+#: admin/views/overview.php:132
+msgid "Frontend"
+msgstr ""
+
+#: admin/views/heartbeat.php:26
+msgid "Only loaded when a theme or plugin enqueues it"
+msgstr ""
+
+#: admin/views/heartbeat.php:30
+msgid "The WordPress Heartbeat API runs periodic admin-ajax requests that power autosave, post locking and live notifications. Slowing it reduces request frequency, but this is a configuration change, not a measured speed improvement. Autosave and post locking stay enabled."
+msgstr ""
+
+#: admin/views/heartbeat.php:34
+msgid "Heartbeat management is turned off in Settings. You can edit the policy, but it is not applied until \"Manage Heartbeat policy\" is enabled."
+msgstr ""
+
+#: admin/views/heartbeat.php:42
+msgid "Policy configuration"
+msgstr ""
+
+#: admin/views/heartbeat.php:42
+msgid "Unsaved changes"
+msgstr ""
+
+#: admin/views/heartbeat.php:45
+msgid "Enabled"
+msgstr ""
+
+#: admin/views/heartbeat.php:45
+msgid "When off, WordPress default Heartbeat behavior applies."
+msgstr ""
+
+#: admin/views/heartbeat.php:49
+msgid "Presets"
+msgstr ""
+
+#: admin/views/heartbeat.php:56
+msgid "\"WordPress default\" applies no changes. Choosing a frequency below switches to Custom."
+msgstr ""
+
+#: admin/views/heartbeat.php:69
+msgid "Editor interval ≥ 60s."
+msgstr ""
+
+#: admin/views/heartbeat.php:70
+msgid "Post-lock refresh and classic-editor autosave will be noticeably slower. Still functional, but not recommended for multi-author sites."
+msgstr ""
+
+#: admin/views/heartbeat.php:75
+msgid "Save policy"
+msgstr ""
+
+#: admin/views/heartbeat.php:76
+#: admin/views/overview.php:140
+msgid "Reset Heartbeat to WordPress default behavior?"
+msgstr ""
+
+#: admin/views/heartbeat.php:76
+msgid "Reset to WordPress default"
+msgstr ""
+
+#: admin/views/heartbeat.php:82
+msgid "Active policy"
+msgstr ""
+
+#: admin/views/heartbeat.php:85
+msgid "Status"
+msgstr ""
+
+#: admin/views/heartbeat.php:85
+msgid "Optimization active"
+msgstr ""
+
+#: admin/views/heartbeat.php:85
+msgid "Not applied — WordPress defaults"
+msgstr ""
+
+#: admin/views/heartbeat.php:86
+msgid "Preset"
+msgstr ""
+
+#: admin/views/heartbeat.php:87
+#: admin/views/overview.php:130
+msgid "Dashboard"
+msgstr ""
+
+#: admin/views/heartbeat.php:87
+#: admin/views/heartbeat.php:88
+#: admin/views/heartbeat.php:89
+#: admin/views/overview.php:130
+#: admin/views/overview.php:131
+#: admin/views/overview.php:132
+msgid "Core default"
+msgstr ""
+
+#: admin/views/heartbeat.php:88
+#: admin/views/overview.php:131
+msgid "Post editor"
+msgstr ""
+
+#: admin/views/heartbeat.php:90
+#: admin/views/overview.php:133
+msgid "Autosave / post-lock"
+msgstr ""
+
+#: admin/views/heartbeat.php:92
+msgid "Applied via the documented heartbeat_settings filter and the wp.heartbeat.interval() API. Heartbeat is never deregistered. Reflects configuration only — not measured network traffic."
+msgstr ""
+
+#: admin/views/logs.php:31
+msgid "All severities"
+msgstr ""
+
+#: admin/views/logs.php:32
+msgid "Info"
+msgstr ""
+
+#: admin/views/logs.php:33
+msgid "Success"
+msgstr ""
+
+#: admin/views/logs.php:35
+msgid "Error"
+msgstr ""
+
+#: admin/views/logs.php:40
+msgid "Activity log"
+msgstr ""
+
+#: admin/views/logs.php:43
+#: admin/views/logs.php:62
+msgid "Severity"
+msgstr ""
+
+#: admin/views/logs.php:49
+msgid "Search events"
+msgstr ""
+
+#: admin/views/logs.php:50
+msgid "Search events…"
+msgstr ""
+
+#: admin/views/logs.php:51
+msgid "Filter"
+msgstr ""
+
+#: admin/views/logs.php:55
+msgid "No activity recorded yet. Events appear here after you scan, clean or change settings."
+msgstr ""
+
+#: admin/views/logs.php:60
+msgid "Time"
+msgstr ""
+
+#: admin/views/logs.php:61
+msgid "Event"
+msgstr ""
+
+#: admin/views/logs.php:63
+msgid "Message"
+msgstr ""
+
+#: admin/views/logs.php:67
+msgid "No events match these filters."
+msgstr ""
+
+#. translators: 1: count, 2: retention days.
+#: admin/views/logs.php:85
+#, php-format
+msgid "%1$d events · retention %2$d days · sanitized — no payloads or credentials recorded"
+msgstr ""
+
+#: admin/views/modal.php:16
+msgid "Confirm transient cleanup"
+msgstr ""
+
+#: admin/views/modal.php:19
+msgid "Deleted transient data cannot be restored. WordPress or plugins regenerate cache entries on demand. Expiration is re-checked at delete time, and uncertain entries are excluded."
+msgstr ""
+
+#: admin/views/modal.php:21
+msgid "Cancel"
+msgstr ""
+
+#: admin/views/modal.php:22
+msgid "Delete expired transients"
+msgstr ""
+
+#: admin/views/overview.php:32
+msgid "Persistent object cache detected"
+msgstr ""
+
+#: admin/views/overview.php:32
+msgid "Transients may live in the cache; scans only see database rows."
+msgstr ""
+
+#. translators: %d: count.
+#: admin/views/overview.php:36
+#, php-format
+msgid "%d verified cleanup candidate"
+msgid_plural "%d verified cleanup candidates"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: count.
+#: admin/views/overview.php:36
+msgid "Expired entries are ready to review and remove."
+msgstr ""
+
+#. translators: %d: count.
+#: admin/views/overview.php:36
+msgid "Cleanup"
+msgstr ""
+
+#. translators: %s: status label.
+#: admin/views/overview.php:40
+#, php-format
+msgid "Last scan: %s"
+msgstr ""
+
+#. translators: %s: status label.
+#: admin/views/overview.php:40
+msgid "Re-run the scan for current results."
+msgstr ""
+
+#. translators: %s: status label.
+#: admin/views/overview.php:40
+msgid "Scanner"
+msgstr ""
+
+#. translators: %s: status label.
+#: admin/views/overview.php:44
+#, php-format
+msgid "Last cleanup: %s"
+msgstr ""
+
+#. translators: %s: status label.
+#: admin/views/overview.php:44
+msgid "Expired-only cleanup is safe to retry."
+msgstr ""
+
+#. translators: %s: status label.
+#: admin/views/overview.php:44
+msgid "Logs"
+msgstr ""
+
+#: admin/views/overview.php:53
+msgid "Welcome to Transient & Heartbeat Guard"
+msgstr ""
+
+#: admin/views/overview.php:54
+msgid "No scan has run yet. Start by inspecting your transient storage — nothing is deleted until you review and confirm."
+msgstr ""
+
+#: admin/views/overview.php:57
+#: admin/views/overview.php:64
+msgid "Configure Heartbeat"
+msgstr ""
+
+#: admin/views/overview.php:71
+#: admin/views/overview.php:117
+msgid "Expired candidates"
+msgstr ""
+
+#: admin/views/overview.php:73
+msgid "expired entries in last scan, incl. excluded"
+msgstr ""
+
+#: admin/views/overview.php:73
+msgid "run a scan to measure"
+msgstr ""
+
+#: admin/views/overview.php:76
+#: admin/views/overview.php:118
+msgid "Verified for cleanup"
+msgstr ""
+
+#. translators: %d: count.
+#: admin/views/overview.php:82
+#, php-format
+msgid "%d excluded as uncertain"
+msgstr ""
+
+#: admin/views/overview.php:84
+msgid "nothing measured yet"
+msgstr ""
+
+#: admin/views/overview.php:90
+#: admin/views/overview.php:126
+#: includes/class-diagnostics.php:146
+msgid "Heartbeat policy"
+msgstr ""
+
+#: admin/views/overview.php:91
+#: admin/views/overview.php:129
+#: includes/class-heartbeat-policy.php:69
+msgid "WordPress default"
+msgstr ""
+
+#. translators: 1: editor interval, 2: frontend interval.
+#: admin/views/overview.php:96
+#, php-format
+msgid "editor %1$s · frontend %2$s"
+msgstr ""
+
+#: admin/views/overview.php:98
+msgid "no changes applied"
+msgstr ""
+
+#: admin/views/overview.php:104
+#: admin/views/overview.php:120
+msgid "Object cache"
+msgstr ""
+
+#: admin/views/overview.php:105
+#: admin/views/overview.php:120
+msgid "Detected"
+msgstr ""
+
+#: admin/views/overview.php:105
+msgid "None"
+msgstr ""
+
+#: admin/views/overview.php:106
+msgid "DB may not show all transients"
+msgstr ""
+
+#: admin/views/overview.php:106
+msgid "DB shows full set"
+msgstr ""
+
+#: admin/views/overview.php:112
+msgid "Database hygiene"
+msgstr ""
+
+#: admin/views/overview.php:115
+#: includes/class-diagnostics.php:122
+msgid "Last scan"
+msgstr ""
+
+#: admin/views/overview.php:115
+msgid "Never"
+msgstr ""
+
+#: admin/views/overview.php:116
+msgid "Scan status"
+msgstr ""
+
+#: admin/views/overview.php:119
+msgid "Est. reclaimable storage"
+msgstr ""
+
+#: admin/views/overview.php:120
+msgid "Not detected"
+msgstr ""
+
+#: admin/views/overview.php:122
+msgid "Review cleanup candidates →"
+msgstr ""
+
+#: admin/views/overview.php:129
+msgid "Current policy"
+msgstr ""
+
+#: admin/views/overview.php:136
+msgid "Adjust policy →"
+msgstr ""
+
+#: admin/views/overview.php:140
+msgid "Reset to default"
+msgstr ""
+
+#: admin/views/overview.php:148
+msgid "Attention required"
+msgstr ""
+
+#: admin/views/overview.php:151
+msgid "Nothing needs attention right now."
+msgstr ""
+
+#: admin/views/overview.php:166
+msgid "Recent activity"
+msgstr ""
+
+#: admin/views/overview.php:166
+msgid "View all →"
+msgstr ""
+
+#: admin/views/overview.php:170
+msgid "No activity recorded yet."
+msgstr ""
+
+#: admin/views/scanner.php:24
+msgid "All entries"
+msgstr ""
+
+#: admin/views/scanner.php:25
+msgid "Eligible for cleanup"
+msgstr ""
+
+#: admin/views/scanner.php:26
+#: admin/views/scanner.php:122
+msgid "Preserved (valid)"
+msgstr ""
+
+#: admin/views/scanner.php:27
+#: admin/views/scanner.php:123
+msgid "Uncertain / excluded"
+msgstr ""
+
+#: admin/views/scanner.php:37
+msgid "Transient scan"
+msgstr ""
+
+#. translators: 1: page size, 2: row limit.
+#: admin/views/scanner.php:41
+#, php-format
+msgid "Bounded inspection of transient rows in pages of %1$d, up to %2$s rows. Read-only — nothing is deleted here."
+msgstr ""
+
+#: admin/views/scanner.php:46
+msgid "Scan scope"
+msgstr ""
+
+#: admin/views/scanner.php:48
+msgid "Scope: All transients"
+msgstr ""
+
+#: admin/views/scanner.php:49
+msgid "Scope: Regular transients"
+msgstr ""
+
+#: admin/views/scanner.php:50
+msgid "Scope: Site transients"
+msgstr ""
+
+#: admin/views/scanner.php:52
+msgid "Start scan"
+msgstr ""
+
+#: admin/views/scanner.php:53
+msgid "Cancel scan"
+msgstr ""
+
+#: admin/views/scanner.php:57
+msgid "Scanning transient storage…"
+msgstr ""
+
+#: admin/views/scanner.php:67
+msgid "No scan results yet"
+msgstr ""
+
+#: admin/views/scanner.php:68
+msgid "Run a scan to inventory transient storage and identify expired entries."
+msgstr ""
+
+#. translators: 1: date, 2: duration in seconds, 3: scope.
+#: admin/views/scanner.php:97
+#, php-format
+msgid "Scanned %1$s · %2$ss processing time · scope: %3$s"
+msgstr ""
+
+#: admin/views/scanner.php:103
+msgid "The scan was interrupted before it finished. Results below are incomplete — run it again."
+msgstr ""
+
+#: admin/views/scanner.php:105
+msgid "This scan was cancelled. Counts below are incomplete."
+msgstr ""
+
+#: admin/views/scanner.php:107
+msgid "These results are outdated (older than 24 hours or a cleanup ran since). Re-scan for current numbers."
+msgstr ""
+
+#: admin/views/scanner.php:110
+msgid "Partial results: the scan row limit was reached before all transient rows were inspected. Counts are lower bounds. Raise the limit in Settings to scan more."
+msgstr ""
+
+#: admin/views/scanner.php:113
+msgid "Network-wide site transients were not inspected: this requires a network administrator on the main site."
+msgstr ""
+
+#: admin/views/scanner.php:119
+msgid "Rows inspected"
+msgstr ""
+
+#: admin/views/scanner.php:120
+msgid "Logical transients"
+msgstr ""
+
+#: admin/views/scanner.php:121
+msgid "Eligible (expired)"
+msgstr ""
+
+#: admin/views/scanner.php:125
+msgid "Orphaned timeouts"
+msgstr ""
+
+#: admin/views/scanner.php:126
+msgid "Est. reclaimable"
+msgstr ""
+
+#: admin/views/scanner.php:135
+msgid "Object cache:"
+msgstr ""
+
+#: admin/views/scanner.php:138
+msgid "detection disabled in Settings."
+msgstr ""
+
+#: admin/views/scanner.php:140
+msgid "persistent object cache detected — WordPress stores new transients in the cache, so this database inventory may be incomplete. Database rows listed here are leftovers that the cache no longer uses."
+msgstr ""
+
+#: admin/views/scanner.php:142
+msgid "none detected — database inspection reflects the full transient set."
+msgstr ""
+
+#: admin/views/scanner.php:145
+msgid "Sizes are approximate (bytes stored in the database). Timeout records are not counted as separate logical transients."
+msgstr ""
+
+#: admin/views/scanner.php:150
+msgid "Logical transient inventory"
+msgstr ""
+
+#: admin/views/scanner.php:154
+msgid "Export CSV"
+msgstr ""
+
+#: admin/views/scanner.php:157
+msgid "Filter records"
+msgstr ""
+
+#: admin/views/scanner.php:178
+msgid "Type"
+msgstr ""
+
+#: admin/views/scanner.php:179
+msgid "Expiration"
+msgstr ""
+
+#: admin/views/scanner.php:181
+msgid "Ownership (hint)"
+msgstr ""
+
+#: admin/views/scanner.php:182
+msgid "Eligibility"
+msgstr ""
+
+#: admin/views/scanner.php:186
+msgid "No records match this filter."
+msgstr ""
+
+#. translators: 1: visible count, 2: total count.
+#: admin/views/scanner.php:205
+#, php-format
+msgid "Showing %1$d of %2$d records · payloads are never read or displayed"
+msgstr ""
+
+#: admin/views/scanner.php:207
+msgid "list truncated to the first 1,000 records (counts above are complete)"
+msgstr ""
+
+#. translators: %d: eligible count.
+#: admin/views/scanner.php:228
+#, php-format
+msgid "Preview cleanup (%d eligible) →"
+msgstr ""
+
+#: admin/views/settings.php:15
+msgid "General"
+msgstr ""
+
+#: admin/views/settings.php:16
+msgid "Enable plugin features"
+msgstr ""
+
+#: admin/views/settings.php:16
+msgid "Master switch for scanning, cleanup and Heartbeat management"
+msgstr ""
+
+#: admin/views/settings.php:17
+msgid "Show admin notices"
+msgstr ""
+
+#: admin/views/settings.php:17
+msgid "Show a notice on the WordPress Dashboard when cleanup candidates or interrupted jobs exist"
+msgstr ""
+
+#: admin/views/settings.php:18
+msgid "Auto-scan on overview load"
+msgstr ""
+
+#: admin/views/settings.php:18
+msgid "Starts a scan when the Overview opens and results are missing or outdated. Off by default to avoid unnecessary queries"
+msgstr ""
+
+#: admin/views/settings.php:20
+msgid "Transient Cleanup"
+msgstr ""
+
+#: admin/views/settings.php:21
+msgid "Cleanup batch size"
+msgstr ""
+
+#: admin/views/settings.php:21
+msgid "Entries processed per request (50–1000), bounded to avoid timeouts"
+msgstr ""
+
+#: admin/views/settings.php:22
+msgid "Scan row limit"
+msgstr ""
+
+#: admin/views/settings.php:22
+msgid "Maximum transient rows inspected per scan (500–50000)"
+msgstr ""
+
+#: admin/views/settings.php:23
+msgid "Uncertain-entry handling"
+msgstr ""
+
+#: admin/views/settings.php:23
+msgid "Expired entries that look like locks, queues or sessions are never bulk-deleted"
+msgstr ""
+
+#: admin/views/settings.php:24
+msgid "Log retention (days)"
+msgstr ""
+
+#: admin/views/settings.php:24
+msgid "Older activity entries are pruned automatically (7–365)"
+msgstr ""
+
+#: admin/views/settings.php:26
+msgid "Heartbeat"
+msgstr ""
+
+#: admin/views/settings.php:27
+msgid "Manage Heartbeat policy"
+msgstr ""
+
+#: admin/views/settings.php:27
+msgid "Allow this plugin to apply the Heartbeat policy"
+msgstr ""
+
+#: admin/views/settings.php:30
+msgid "Debug logging"
+msgstr ""
+
+#: admin/views/settings.php:30
+msgid "Also log scan starts and every cleanup batch (sanitized)"
+msgstr ""
+
+#: admin/views/settings.php:31
+msgid "Object-cache detection"
+msgstr ""
+
+#: admin/views/settings.php:31
+msgid "Detect a persistent cache and warn that database scans may be incomplete"
+msgstr ""
+
+#: admin/views/settings.php:55
+msgid "Always exclude (safe)"
+msgstr ""
+
+#: admin/views/settings.php:56
+msgid "Flag for manual review (allow explicit selection)"
+msgstr ""
+
+#: admin/views/settings.php:65
+msgid "Save changes"
+msgstr ""
+
+#: admin/views/settings.php:66
+msgid "Restore all settings to their defaults?"
+msgstr ""
+
+#: admin/views/settings.php:66
+msgid "Restore defaults"
+msgstr ""
+
+#: includes/class-activity-log.php:30
+msgid "Scan started"
+msgstr ""
+
+#: includes/class-activity-log.php:31
+msgid "Scan completed"
+msgstr ""
+
+#: includes/class-activity-log.php:32
+msgid "Scan completed (partial)"
+msgstr ""
+
+#: includes/class-activity-log.php:33
+msgid "Scan cancelled"
+msgstr ""
+
+#: includes/class-activity-log.php:34
+msgid "Scan failed"
+msgstr ""
+
+#: includes/class-activity-log.php:35
+msgid "Cleanup started"
+msgstr ""
+
+#: includes/class-activity-log.php:36
+msgid "Cleanup completed"
+msgstr ""
+
+#: includes/class-activity-log.php:37
+msgid "Cleanup partially completed"
+msgstr ""
+
+#: includes/class-activity-log.php:38
+msgid "Cleanup cancelled"
+msgstr ""
+
+#: includes/class-activity-log.php:39
+msgid "Cleanup failed"
+msgstr ""
+
+#: includes/class-activity-log.php:40
+msgid "Cleanup batch"
+msgstr ""
+
+#: includes/class-activity-log.php:41
+msgid "Cleanup interrupted"
+msgstr ""
+
+#: includes/class-activity-log.php:42
+msgid "Heartbeat policy updated"
+msgstr ""
+
+#: includes/class-activity-log.php:43
+msgid "Heartbeat policy reset"
+msgstr ""
+
+#: includes/class-activity-log.php:44
+msgid "Settings changed"
+msgstr ""
+
+#: includes/class-activity-log.php:45
+msgid "Settings restored"
+msgstr ""
+
+#: includes/class-activity-log.php:46
+msgid "Diagnostics executed"
+msgstr ""
+
+#: includes/class-activity-log.php:47
+msgid "Export generated"
+msgstr ""
+
+#: includes/class-cleanup-manager.php:145
+msgid "Select at least one transient."
+msgstr ""
+
+#: includes/class-cleanup-manager.php:148
+msgid "Too many transients selected."
+msgstr ""
+
+#: includes/class-cleanup-manager.php:154
+msgid "The selection contains an invalid transient identifier."
+msgstr ""
+
+#: includes/class-cleanup-manager.php:159
+msgid "You cannot clean network-wide site transients."
+msgstr ""
+
+#: includes/class-cleanup-manager.php:179
+#: includes/class-transient-scanner.php:87
+msgid "Plugin features are disabled in Settings."
+msgstr ""
+
+#: includes/class-cleanup-manager.php:194
+msgid "Another cleanup is already running. Wait for it to finish or cancel it."
+msgstr ""
+
+#: includes/class-cleanup-manager.php:254
+#: includes/class-cleanup-manager.php:484
+msgid "This cleanup job is not running."
+msgstr ""
+
+#: includes/class-cleanup-manager.php:258
+msgid "The cleanup lock was lost. Start the cleanup again; it is safe to retry."
+msgstr ""
+
+#: includes/class-diagnostics.php:42
+msgid "WordPress version"
+msgstr ""
+
+#. translators: %s: version.
+#: includes/class-diagnostics.php:46
+#: includes/class-diagnostics.php:57
+#, php-format
+msgid "%s — supported"
+msgstr ""
+
+#. translators: 1: version, 2: minimum version.
+#: includes/class-diagnostics.php:48
+#: includes/class-diagnostics.php:59
+#, php-format
+msgid "%1$s — requires %2$s or later"
+msgstr ""
+
+#: includes/class-diagnostics.php:53
+msgid "PHP version"
+msgstr ""
+
+#: includes/class-diagnostics.php:62
+msgid "Plugin version"
+msgstr ""
+
+#: includes/class-diagnostics.php:67
+msgid "Database server"
+msgstr ""
+
+#: includes/class-diagnostics.php:69
+msgid "Could not determine database version"
+msgstr ""
+
+#: includes/class-diagnostics.php:75
+msgid "Persistent object cache"
+msgstr ""
+
+#: includes/class-diagnostics.php:78
+msgid "Detected — transients may live in the cache instead of the database; scans only see database rows."
+msgstr ""
+
+#: includes/class-diagnostics.php:79
+msgid "Not detected — database inspection reflects the full transient set."
+msgstr ""
+
+#: includes/class-diagnostics.php:84
+msgid "Multisite"
+msgstr ""
+
+#: includes/class-diagnostics.php:88
+msgid "Network installation — network site transients (sitemeta) included in scans."
+msgstr ""
+
+#: includes/class-diagnostics.php:89
+msgid "Network installation — only this site's transients are scanned; network site transients require a network administrator on the main site."
+msgstr ""
+
+#: includes/class-diagnostics.php:90
+msgid "Single-site installation"
+msgstr ""
+
+#: includes/class-diagnostics.php:97
+msgid "WP-Cron"
+msgstr ""
+
+#: includes/class-diagnostics.php:100
+msgid "DISABLE_WP_CRON is set — ensure a system cron triggers wp-cron.php so log pruning and core transient cleanup run."
+msgstr ""
+
+#. translators: %s: human time difference.
+#: includes/class-diagnostics.php:103
+#, php-format
+msgid "Enabled · log maintenance scheduled in %s"
+msgstr ""
+
+#: includes/class-diagnostics.php:104
+msgid "Enabled · maintenance event not scheduled (reactivate the plugin to reschedule)"
+msgstr ""
+
+#: includes/class-diagnostics.php:110
+msgid "Autoloaded transient rows"
+msgstr ""
+
+#: includes/class-diagnostics.php:113
+msgid "Could not count autoloaded transient rows"
+msgstr ""
+
+#. translators: %d: row count.
+#: includes/class-diagnostics.php:115
+#, php-format
+msgid "%d transient row is autoloaded on every request"
+msgid_plural "%d transient rows are autoloaded on every request"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: status, 2: date.
+#: includes/class-diagnostics.php:126
+#, php-format
+msgid "%1$s · %2$s"
+msgstr ""
+
+#: includes/class-diagnostics.php:127
+msgid "No scan has run yet"
+msgstr ""
+
+#: includes/class-diagnostics.php:133
+msgid "Last cleanup"
+msgstr ""
+
+#. translators: 1: removed count, 2: failed count, 3: status.
+#: includes/class-diagnostics.php:137
+#, php-format
+msgid "%1$d removed · %2$d failed · %3$s"
+msgstr ""
+
+#: includes/class-diagnostics.php:138
+msgid "No cleanup has run yet"
+msgstr ""
+
+#. translators: %s: preset label.
+#: includes/class-diagnostics.php:150
+#, php-format
+msgid "Active · %s · configuration valid"
+msgstr ""
+
+#: includes/class-diagnostics.php:151
+msgid "Inactive · WordPress default Heartbeat behavior"
+msgstr ""
+
+#: includes/class-diagnostics.php:157
+msgid "Configuration conflicts"
+msgstr ""
+
+#. translators: %d: number of callbacks.
+#: includes/class-diagnostics.php:161
+#, php-format
+msgid "%d other callback modifies heartbeat_settings — another plugin may also control Heartbeat."
+msgid_plural "%d other callbacks modify heartbeat_settings — another plugin may also control Heartbeat."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-diagnostics.php:162
+msgid "No other heartbeat_settings callbacks detected"
+msgstr ""
+
+#: includes/class-diagnostics.php:217
+msgid "Not scanned"
+msgstr ""
+
+#: includes/class-diagnostics.php:218
+msgid "Scanning"
+msgstr ""
+
+#: includes/class-diagnostics.php:219
+msgid "Running"
+msgstr ""
+
+#: includes/class-diagnostics.php:220
+msgid "Completed"
+msgstr ""
+
+#: includes/class-diagnostics.php:221
+msgid "Partial results"
+msgstr ""
+
+#: includes/class-diagnostics.php:223
+msgid "Cancelled"
+msgstr ""
+
+#: includes/class-diagnostics.php:224
+msgid "Results outdated"
+msgstr ""
+
+#: includes/class-diagnostics.php:225
+msgid "Interrupted"
+msgstr ""
+
+#: includes/class-heartbeat-policy.php:70
+msgid "Conservative"
+msgstr ""
+
+#: includes/class-heartbeat-policy.php:71
+msgid "Balanced"
+msgstr ""
+
+#: includes/class-heartbeat-policy.php:72
+msgid "Aggressive"
+msgstr ""
+
+#: includes/class-heartbeat-policy.php:73
+msgid "Custom"
+msgstr ""
+
+#: includes/class-heartbeat-policy.php:128
+msgid "Invalid Heartbeat policy."
+msgstr ""
+
+#: includes/class-heartbeat-policy.php:133
+msgid "Unknown Heartbeat preset."
+msgstr ""
+
+#. translators: %s: Heartbeat context name.
+#: includes/class-heartbeat-policy.php:159
+#, php-format
+msgid "Invalid Heartbeat frequency for the %s context."
+msgstr ""
+
+#: includes/class-heartbeat-policy.php:317
+msgid "Disabled"
+msgstr ""
+
+#. translators: %d: seconds.
+#: includes/class-heartbeat-policy.php:320
+#, php-format
+msgid "%ds"
+msgstr ""
+
+#: includes/class-transient-classifier.php:117
+msgid "Expired — verified at delete time"
+msgstr ""
+
+#: includes/class-transient-classifier.php:118
+msgid "Not expired — preserved"
+msgstr ""
+
+#: includes/class-transient-classifier.php:119
+msgid "No expiration recorded — never auto-cleaned"
+msgstr ""
+
+#: includes/class-transient-classifier.php:120
+msgid "Malformed timeout value — excluded"
+msgstr ""
+
+#: includes/class-transient-classifier.php:121
+msgid "Possible operational use (lock/queue/session) — excluded"
+msgstr ""
+
+#: includes/class-transient-classifier.php:122
+msgid "Orphaned timeout record (expired)"
+msgstr ""
+
+#: includes/class-transient-classifier.php:123
+msgid "Orphaned timeout record (not expired)"
+msgstr ""
+
+#: includes/class-transient-classifier.php:124
+msgid "Renewed after scan — preserved"
+msgstr ""
+
+#: includes/class-transient-classifier.php:125
+msgid "Already removed"
+msgstr ""
+
+#: includes/class-transient-classifier.php:126
+msgid "Not a transient record"
+msgstr ""
+
+#: includes/class-transient-classifier.php:140
+#: includes/class-transient-classifier.php:141
+msgid "Core · feeds"
+msgstr ""
+
+#: includes/class-transient-classifier.php:142
+msgid "Core · dashboard"
+msgstr ""
+
+#: includes/class-transient-classifier.php:143
+msgid "Core · updates"
+msgstr ""
+
+#: includes/class-transient-classifier.php:144
+msgid "Core · themes"
+msgstr ""
+
+#: includes/class-transient-classifier.php:145
+msgid "Core · browser check"
+msgstr ""
+
+#: includes/class-transient-classifier.php:146
+msgid "Core · PHP check"
+msgstr ""
+
+#: includes/class-transient-classifier.php:147
+msgid "Core · Site Health"
+msgstr ""
+
+#: includes/class-transient-classifier.php:148
+msgid "Core · blocks"
+msgstr ""
+
+#: includes/class-transient-classifier.php:149
+#: includes/class-transient-classifier.php:150
+msgid "Core · patterns"
+msgstr ""
+
+#: includes/class-transient-classifier.php:151
+msgid "Core · filesystem"
+msgstr ""
+
+#: includes/class-transient-classifier.php:152
+msgid "Core · WP-Cron"
+msgstr ""
+
+#: includes/class-transient-classifier.php:153
+msgid "Core · translations"
+msgstr ""
+
+#: includes/class-transient-classifier.php:154
+msgid "Core · plugin installer"
+msgstr ""
+
+#: includes/class-transient-classifier.php:155
+msgid "Core · plugins"
+msgstr ""
+
+#: includes/class-transient-classifier.php:156
+msgid "Core · events"
+msgstr ""
+
+#: includes/class-transient-classifier.php:163
+msgid "Action Scheduler"
+msgstr ""
+
+#: includes/class-transient-classifier.php:170
+msgid "Unknown"
+msgstr ""
+
+#: includes/class-transient-repository.php:197
+msgid "Database query failed while reading transient rows."
+msgstr ""
+
+#: includes/class-transient-repository.php:288
+msgid "Database query failed while selecting expired transients."
+msgstr ""
+
+#: includes/class-transient-scanner.php:90
+msgid "Invalid scan scope."
+msgstr ""
+
+#: includes/class-transient-scanner.php:93
+msgid "A scan is already in progress."
+msgstr ""
+
+#: includes/class-transient-scanner.php:157
+#: includes/class-transient-scanner.php:384
+msgid "No scan is in progress."
+msgstr ""
+
+#: admin/js/admin.js:39
+msgid "Request failed."
+msgstr ""
+
+#: admin/js/admin.js:77
+#, js-format
+msgid "Inspecting rows in bounded pages · %d rows scanned"
+msgstr ""
+
+#: admin/js/admin.js:82
+msgid "Scan finished."
+msgstr ""
+
+#: admin/js/admin.js:98
+msgid "Starting scan…"
+msgstr ""
+
+#: admin/js/admin.js:99
+msgid "Scan started."
+msgstr ""
+
+#: admin/js/admin.js:174
+#, js-format
+msgid "Clean %d selected…"
+msgstr ""
+
+#: admin/js/admin.js:180
+#, js-format
+msgid "Batch %1$d · %2$d removed · %3$d skipped · %4$d failed · re-verifying expiration before each delete"
+msgstr ""
+
+#: admin/js/admin.js:184
+msgid "Cleanup finished."
+msgstr ""
+
+#: admin/js/admin.js:193
+msgid "Starting cleanup…"
+msgstr ""
+
+#: admin/js/admin.js:209
+#, js-format
+msgid "You are about to permanently delete %d verified-expired transient entries found by the last scan, plus any others that have expired since. This cannot be undone."
+msgstr ""
+
+#: admin/js/admin.js:215
+#, js-format
+msgid "You are about to permanently delete %d selected transients. Each one is re-checked and skipped if it is no longer expired. This cannot be undone."
+msgstr ""

@@ -1,5 +1,5 @@
 === Transient & Heartbeat Guard ===
-Contributors: (add your WordPress.org username)
+Contributors: mostafijemon
 Tags: transients, heartbeat, database, cleanup, performance
 Requires at least: 6.0
 Tested up to: 6.9

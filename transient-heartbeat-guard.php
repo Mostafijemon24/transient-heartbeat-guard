@@ -1,12 +1,13 @@
 <?php
 /**
  * Plugin Name:       Transient & Heartbeat Guard
- * Plugin URI:        https://github.com/transient-heartbeat-guard/transient-heartbeat-guard
+ * Plugin URI:        https://github.com/Mostafijemon24/transient-heartbeat-guard
  * Description:       Local transient cleanup, database diagnostics and Heartbeat optimization. Previews before deleting, removes only verified-expired transients, and tunes Heartbeat frequency per context.
  * Version:           1.0.0
  * Requires at least: 6.0
  * Requires PHP:      7.4
- * Author:            Transient & Heartbeat Guard contributors
+ * Author:            Mostafij Emon
+ * Author URI:        https://mostafijemon.com/
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       transient-heartbeat-guard

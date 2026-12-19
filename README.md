@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/banner.svg" alt="Transient &amp; Heartbeat Guard — Local transient cleanup, database diagnostics and Heartbeat optimisation for WordPress." width="100%">
+  <img src=".github/assets/banner.jpg" alt="Transient &amp; Heartbeat Guard — Local transient cleanup, database diagnostics and Heartbeat optimisation for WordPress." width="100%">
 </p>
 
 <h1 align="center">Transient &amp; Heartbeat Guard</h1>
